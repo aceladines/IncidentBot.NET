@@ -12,9 +12,13 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Folder Include="Abstractions/Notifications/" />
     <Folder Include="Domain/" />
     <Folder Include="Domain/Entities/" />
     <Folder Include="DTOs/Response/" />
+    <Folder Include="Infrastructure/" />
+    <Folder Include="Infrastructure/Email/" />
+    <Folder Include="Infrastructure/Notifications/" />
     <Folder Include="Services/" />
     <Folder Include="Services/Interfaces/" />
   </ItemGroup>
